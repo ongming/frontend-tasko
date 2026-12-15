@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap');
+@import "tailwindcss";
+
+/* Cấu hình font-family chuẩn IBM Plex Sans & JetBrains Mono cho độ sắc nét kỹ thuật */
+@theme {
+  --font-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Áp dụng IBM Plex Sans cho toàn bộ hệ thống */
+:root {
+  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+body {
+  font-family: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: #ffffff;
+  color: #0f172a;
+  overflow-x: hidden;
+  margin: 0;
+  padding: 0;
+  caret-color: #4f46e5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Impeccable Craft Floor: Browser Surfaces & Themed Details */
+::selection {
+  background-color: rgba(99, 102, 241, 0.22);
+  color: #312e81;
+}
+
+/* Focus Ring: Chuẩn trợ năng và tương phản cao */
+:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 1px;
+}
+
+/* Thanh cuộn siêu mỏng tinh tế thay cho scrollbar xám thô mặc định */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Tabular numbers cho bảng số liệu, IDs và chỉ số đếm */
+.tabular-nums, .font-mono {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Slogan chữ viết tay (Better Team Bigger Goals) */
+.font-handwriting {
+  font-family: 'Caveat', cursive;
+}
